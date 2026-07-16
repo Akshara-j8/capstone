@@ -1,0 +1,62 @@
+{
+  "C001": {
+    "customer_id": "C001",
+    "name": "John Smith",
+    "email": "john.smith@example.com",
+    "phone": "+1-555-0101",
+    "account_status": "active",
+    "member_since": "2022-03-15",
+    "tier": "Gold",
+    "total_orders": 23,
+    "lifetime_value": 1847.50,
+    "address": {"street": "123 Main St", "city": "New York", "state": "NY", "zip": "10001"}
+  },
+  "C002": {
+    "customer_id": "C002",
+    "name": "Sarah Johnson",
+    "email": "sarah.j@example.com",
+    "phone": "+1-555-0102",
+    "account_status": "active",
+    "member_since": "2023-01-20",
+    "tier": "Silver",
+    "total_orders": 8,
+    "lifetime_value": 623.75,
+    "address": {"street": "456 Oak Ave", "city": "Boston", "state": "MA", "zip": "02101"}
+  },
+  "C003": {
+    "customer_id": "C003",
+    "name": "Mike Davis",
+    "email": "mike.d@example.com",
+    "phone": "+1-555-0103",
+    "account_status": "active",
+    "member_since": "2024-06-10",
+    "tier": "Bronze",
+    "total_orders": 3,
+    "lifetime_value": 189.25,
+    "address": {"street": "789 Pine Rd", "city": "Chicago", "state": "IL", "zip": "60601"}
+  },
+  "C004": {
+    "customer_id": "C004",
+    "name": "Emily Chen",
+    "email": "emily.c@example.com",
+    "phone": "+1-555-0104",
+    "account_status": "active",
+    "member_since": "2021-11-05",
+    "tier": "Platinum",
+    "total_orders": 47,
+    "lifetime_value": 5923.00,
+    "address": {"street": "321 Elm St", "city": "San Francisco", "state": "CA", "zip": "94102"}
+  },
+  "C005": {
+    "customer_id": "C005",
+    "name": "Robert Brown",
+    "email": "rob.b@example.com",
+    "phone": "+1-555-0105",
+    "account_status": "active",
+    "member_since": "2025-02-14",
+    "tier": "Bronze",
+    "total_orders": 2,
+    "lifetime_value": 112.50,
+    "address": {"street": "654 Maple Dr", "city": "Austin", "state": "TX", "zip": "73301"}
+  }
+}
