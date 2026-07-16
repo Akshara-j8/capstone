@@ -1,28 +1,50 @@
 {
-  "TK-0001": {
-    "ticket_id": "TK-0001",
-    "customer_id": "C001",
-    "order_id": "A4821",
-    "subject": "Order delayed - need update",
-    "status": "resolved",
-    "priority": "normal",
-    "category": "order_status",
-    "created_at": "2026-07-11T10:30:00Z",
-    "resolved_at": "2026-07-11T10:35:00Z",
-    "resolution": "Order delay confirmed. $10 goodwill credit applied. ETA updated.",
-    "agent": "AI_AGENT"
-  },
-  "TK-0002": {
-    "ticket_id": "TK-0002",
+  "TK-074820": {
+    "ticket_id": "TK-074820",
     "customer_id": "C004",
     "order_id": "D1156",
-    "subject": "Defective smart watch - requesting refund",
-    "status": "escalated",
-    "priority": "high",
+    "subject": "[REFUND_REQUEST] My smart watch order D1156 is defective. I want a full refund of $249.99.",
     "category": "refund_request",
-    "created_at": "2026-07-12T14:20:00Z",
-    "resolved_at": null,
-    "resolution": "Pending human approval for $249.99 refund",
-    "agent": "AI_AGENT"
+    "priority": "high",
+    "status": "approved",
+    "escalation_reason": "Refunds above $100 require management approval and human agent review per policy RF-3.",
+    "notes": "",
+    "created_at": "2026-07-16T09:52:33.820162+00:00",
+    "resolved_at": "2026-07-16T10:09:50.709294+00:00",
+    "resolution": "Approved by human agent",
+    "agent": "AI_AGENT",
+    "resolved_by": "human_agent"
+  },
+  "TK-00D74F": {
+    "ticket_id": "TK-00D74F",
+    "customer_id": null,
+    "order_id": null,
+    "subject": "[COMPLAINT] I am going to sue your company and file a chargeback!",
+    "category": "complaint",
+    "priority": "high",
+    "status": "rejected",
+    "escalation_reason": "Legal/complaint language detected",
+    "notes": "",
+    "created_at": "2026-07-16T09:52:33.947268+00:00",
+    "resolved_at": "2026-07-16T10:09:54.072928+00:00",
+    "resolution": "Rejected by human agent",
+    "agent": "AI_AGENT",
+    "resolved_by": "human_agent"
+  },
+  "TK-223F88": {
+    "ticket_id": "TK-223F88",
+    "customer_id": "C001",
+    "order_id": "A4821",
+    "subject": "[REFUND_REQUEST] 10000",
+    "category": "refund_request",
+    "priority": "high",
+    "status": "approved",
+    "escalation_reason": "The requested refund amount ($10,000) exceeds the $100 threshold for management approval and requires human agent review per policy RF-3.",
+    "notes": "",
+    "created_at": "2026-07-16T10:05:57.159490+00:00",
+    "resolved_at": "2026-07-16T10:09:37.825841+00:00",
+    "resolution": "Approved by human agent",
+    "agent": "AI_AGENT",
+    "resolved_by": "human_agent"
   }
 }

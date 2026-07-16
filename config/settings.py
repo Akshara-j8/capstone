@@ -8,11 +8,11 @@ from dotenv import load_dotenv
 
 # Load .env from project root
 _ROOT = Path(__file__).resolve().parents[1]
-load_dotenv(_ROOT / ".env", override=False)
+load_dotenv(_ROOT / ".env", override=True)
 
 OPENROUTER_API_KEY: str = os.getenv("OPENROUTER_API_KEY", "")
 OPENROUTER_BASE_URL: str = os.getenv("OPENROUTER_BASE_URL", "https://openrouter.ai/api/v1")
-OPENROUTER_MODEL: str = os.getenv("OPENROUTER_MODEL", "google/gemma-3-27b-it:free")
+OPENROUTER_MODEL: str = os.getenv("OPENROUTER_MODEL", "google/gemma-4-26b-a4b-it:free")
 
 PROJECT_ROOT: Path = _ROOT
 KNOWLEDGE_BASE_DIR: Path = _ROOT / "knowledge_base"
